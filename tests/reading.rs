@@ -108,7 +108,7 @@ fn storage_loss_and_replacement_require_a_new_book_selection() {
     );
     assert_eq!(pen.state(), State::Starting);
     assert_eq!(pen.handle(Event::StorageReady), None);
-    assert_eq!(pen.handle(Event::Tap(Oid(5))), None);
+    assert_eq!(pen.handle(Event::Tap(Oid(100))), None);
 }
 
 #[test]
