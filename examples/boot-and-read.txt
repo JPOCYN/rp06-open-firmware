@@ -1,0 +1,11 @@
+on
+sensor-ready
+tap 100 # storage is still mounting
+storage-ready
+tap 100 # choose the first book
+tap 10  # request its audio immediately, even if the beep is playing
+tap 200 # choose the second book, which reuses code 10
+tap 10
+storage-lost
+tap 10
+off
