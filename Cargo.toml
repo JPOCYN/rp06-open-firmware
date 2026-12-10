@@ -1,0 +1,23 @@
+[package]
+name = "rp06-open-firmware"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Portable reading-pen firmware core for the Littlebean RP-06 project"
+
+[lib]
+path = "src/lib.rs"
+
+[features]
+simulator = []
+
+[[bin]]
+name = "rp06-sim"
+path = "src/bin/sim.rs"
+required-features = ["simulator"]
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
